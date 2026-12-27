@@ -1,0 +1,9 @@
+[Event "PythonChess"]
+[Site "?"]
+[Date "2026.12.26"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. e4 { [%eval 0.26] BOOK } 1... e5 { [%eval 0.26] BOOK } 2. Nf3 { [%eval 0.26] BOOK } 2... Nf6 { [%eval 0.36] BOOK } 3. c3 { [%eval -0.30] INACCURACY } 3... d6 { [%eval 0.14] GOOD } 4. d4 { [%eval -0.10] GOOD } 4... exd4 { [%eval -0.03] BEST } 5. Nxd4 { [%eval -0.51] GOOD } 5... Nxe4 { [%eval -0.46] BEST } 6. Bg5 { [%eval -7.58] BLUNDER } 6... d5 { [%eval 8.28] BLUNDER } 7. Bxd8 { [%eval 8.24] BEST } 7... Kxd8 { [%eval 8.10] BEST } 8. Nf5 { [%eval 6.17] MISTAKE } 8... Bb4 { [%eval 8.55] BLUNDER } 9. cxb4 { [%eval 8.45] BEST } 9... Nc3 { [%eval 11.27] INACCURACY } 10. Qxd5+ { [%eval -0.37] MISSED WIN } 10... Ke8 { [%eval 15.50] BLUNDER } 11. Nxc3 { [%eval 14.46] GOOD } 11... c6 { [%eval 17.55] INACCURACY } 12. Ne4 { [%eval 7.43] GOOD } 12... b6 { [%eval #7] BLUNDER } 13. Ned6+ { [%eval #6] BEST } 13... Kf8 { [%eval #1] GOOD } 14. Nh4 { [%eval 8.25] INACCURACY } 14... b5 { [%eval #1] BLUNDER } 15. Ng6+ { [%eval #1] GOOD } 15... Kg8 { [%eval #1] GOOD } 16. Nxh8 { [%eval 9.42] INACCURACY } 16... Na6 { [%eval #2] BLUNDER } 17. Ng6 { [%eval 10.06] INACCURACY } 17... Bb7 { [%eval #1] BLUNDER } 18. Nxb7 { [%eval 10.36] INACCURACY } 18... Rf8 { [%eval 17.38] INACCURACY } 19. Nd6 { [%eval 12.02] GOOD } 19... Nxb4 { [%eval #4] BLUNDER } 20. Ne7+ { [%eval #3] BEST } 20... Kh8 { [%eval #3] FORCED } 21. Ndf5 { [%eval 9.77] INACCURACY } 21... Nd3+ { [%eval 18.32] INACCURACY } 22. Kd2 { [%eval 12.03] GOOD } 22... Nxb2 { [%eval #5] BLUNDER } 23. Nh6 { [%eval 9.28] INACCURACY } 23... Na4 { [%eval #3] BLUNDER } 24. Ng6+ { [%eval 14.78] INACCURACY } 24... fxg6 { [%eval #2] BLUNDER } 25. Qg8+ { [%eval #1] BEST } 25... Rxg8 { [%eval #1] FORCED } 26. Nf7# { BEST } 1-0

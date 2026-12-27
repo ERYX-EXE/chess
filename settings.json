@@ -1,0 +1,30 @@
+{
+  "theme": "walnut",
+  "piece_set": "classic",
+  "show_moves": true,
+  "auto_flip": false,
+  "animations": true,
+  "sounds": true,
+  "show_best": false,
+  "auto_analyse": true,
+  "minutes": 17,
+  "increment": 5,
+  "depth": 18,
+  "analysis_seconds": 2.0,
+  "multipv": 3,
+  "engine_path": "",
+  "thresholds": {
+    "excellent": 20,
+    "good": 50,
+    "inaccuracy": 100,
+    "mistake": 200,
+    "winning": 300,
+    "still_winning": 100,
+    "decided": 700,
+    "great_gap": 150,
+    "brilliant_loss": 15,
+    "min_depth": 10,
+    "brilliant_depth": 14,
+    "sacrifice": 2
+  }
+}
